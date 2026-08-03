@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box1 {
+            height: 200px;
+            width: 200px;
+            border: 1px solid black;
+            background-color: lightgrey;
+            position: absolute;
+            animation-name: boxslide1;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+
+        .box2 {
+            height: 200px;
+            width: 200px;
+            border: 1px solid black;
+            background-color: lightgreen;
+            position: absolute;
+            animation-name: boxslide2;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes boxslide1 {
+            0% {
+                top: 0;
+                left: 0;
+            }
+
+            25% {
+                top: 0;
+                left: calc(100vw - 200px);
+            }
+
+            50% {
+                top: calc(100vh - 200px);
+                left: calc(100vw - 200px);
+            }
+
+            75% {
+                top: calc(100vh - 200px);
+                left: 0;
+            }
+
+            100% {
+                top: 0;
+                left: 0;
+            }
+        }
+
+        @keyframes boxslide2 {
+            0% {
+                top: 0;
+                left: calc(100vw - 200px);
+            }
+
+            25% {
+                top: calc(100vh - 200px);
+                left: calc(100vw - 200px);
+            }
+
+            50% {
+                top: calc(100vh - 200px);
+                left: 0;
+            }
+
+            75% {
+                top: 0;
+                left: 0;
+            }
+
+            100% {
+                top: 0;
+                left: calc(100vw - 200px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box1"></div>
+    <div class="box2"></div>
+</body>
+
+</html>

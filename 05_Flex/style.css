@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    block-size: border-box;
+    ;
+}
+
+.container {
+    height: 80vh;
+    background-color: yellow;
+    width: 80%;
+    display: flex;
+    flex-direction: right;
+}
+
+.item {
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    color: burlywood;
+    font-size: 30px;
+    border: 2px solid rgb(10, 10, 10);
+
+
+}
